@@ -6,7 +6,7 @@
 <title>Projects — Alreem Alkaabi</title>
 <meta name="description" content="Selected projects by Alreem Alkaabi, including AI, computer vision, NLP, and full-stack web development work.">
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="styles.css?v=20261107-local">
+<link rel="stylesheet" href="styles.css?v=20261206-horizontal-projects">
 </head>
 <body>
 
@@ -53,71 +53,114 @@
       <button class="filter-btn" onclick="filterProjects('data', this)">Data Visualization</button>
     </div>
 
-    <div class="projects-grid" id="projectsGrid">
+    <div class="projects-grid projects-horizontal" id="projectsGrid">
+      <div class="project-card fade-in" id="arabic-visual-content" data-category="python ai">
+        <div class="project-summary">
+          <div class="project-accent"></div>
+          <h3 class="project-title">When AI Writes Arabic: Evaluating and Reducing Arabic Text Rendering Errors and Hallucinations in Generative Visual Content</h3>
+          <div class="project-tags">
+          <span class="project-tag">Python</span>
+          <span class="project-tag">Arabic NLP</span>
+          <span class="project-tag">OCR</span>
+          <span class="project-tag">Generative AI</span>
+          <span class="project-tag">ControlNet</span>
+        </div>
+        </div>
+        <div class="project-description">
+          <p class="project-desc">Contributed to research that applies Arabic NLP to detect and mitigate hallucinations in AI-generated graphics and charts. Explored different prompting strategies. Built a dataset using standardized Arabic prompts and compared text rendering across GPT Image 1, GPT Image 2, Grok Imagine Image, Nano Banana 2, Seedream 5, and FLUX.2 Flex.</p>
+          <p class="project-desc">Developed a Python OCR pipeline to compare extracted text with reference text using Character Error Rate (CER), Word Error Rate (WER), and Normalized Edit Distance (NED). Analyzed how scores varied with text normalization and reference-text length and contributed to a taxonomy of Arabic text, layout, and chart errors.</p>
+          <p class="project-desc">Currently researching whether reference-image conditioning with ControlNet can reduce Arabic rendering errors such as pseudo-Arabic text, misplaced dots, broken letter joins, and missing or misplaced diacritics (tashkeel). Also investigating how to generate charts with correct right-to-left (RTL) layouts and validate their labels and plotted values against the source data.</p>
+        </div>
+      </div>
+
       <div class="project-card fade-in" data-category="python ai">
-        <div class="project-accent"></div>
-        <h3 class="project-title">Transportation Access Classifier</h3>
-        <p class="project-desc">Built a CNN using TensorFlow and Keras to classify vehicle images by type. Applied data preprocessing, model evaluation, and visualization techniques.</p>
-        <div class="project-tags">
+        <div class="project-summary">
+          <div class="project-accent"></div>
+          <h3 class="project-title">Transportation Access Classifier</h3>
+          <div class="project-tags">
           <span class="project-tag">Python</span>
           <span class="project-tag">Computer Vision</span>
           <span class="project-tag">Keras</span>
         </div>
+        </div>
+        <div class="project-description">
+          <p class="project-desc">Built a CNN using TensorFlow and Keras to classify vehicle images by type. Applied data preprocessing, model evaluation, and visualization techniques.</p>
+        </div>
       </div>
 
       <div class="project-card fade-in" data-category="web">
-        <div class="project-accent"></div>
-        <h3 class="project-title">Lost and Found Website</h3>
-        <p class="project-desc">Developed a full-stack web application with JSP, Servlets, and JDBC connected to a MySQL database for managing lost and found items.</p>
-        <div class="project-tags">
+        <div class="project-summary">
+          <div class="project-accent"></div>
+          <h3 class="project-title">Lost and Found Website</h3>
+          <div class="project-tags">
           <span class="project-tag">HTML / CSS</span>
           <span class="project-tag">Java</span>
           <span class="project-tag">SQL</span>
         </div>
+        </div>
+        <div class="project-description">
+          <p class="project-desc">Developed a full-stack web application with JSP, Servlets, and JDBC connected to a MySQL database for managing lost and found items.</p>
+        </div>
       </div>
 
       <div class="project-card fade-in" data-category="python ai">
-        <div class="project-accent"></div>
-        <h3 class="project-title">Sequence Labeling: POS & NER</h3>
-        <p class="project-desc">Implemented part-of-speech tagging and named entity recognition using machine learning techniques for contextual text annotation.</p>
-        <div class="project-tags">
+        <div class="project-summary">
+          <div class="project-accent"></div>
+          <h3 class="project-title">Sequence Labeling: POS & NER</h3>
+          <div class="project-tags">
           <span class="project-tag">Python</span>
           <span class="project-tag">NLP</span>
           <span class="project-tag">Machine Learning</span>
         </div>
+        </div>
+        <div class="project-description">
+          <p class="project-desc">Implemented part-of-speech tagging and named entity recognition using machine learning techniques for contextual text annotation.</p>
+        </div>
       </div>
 
       <div class="project-card fade-in" data-category="python ai">
-        <div class="project-accent"></div>
-        <h3 class="project-title">Arabic Sign Language Recognition</h3>
-        <p class="project-desc">Evaluated a custom CNN alongside pre-trained ResNet50 and MobileNetV3 models, achieving 95.24% validation accuracy. Deployed via Streamlit Cloud with interactive demos to aid sign learning.</p>
-        <div class="project-tags">
+        <div class="project-summary">
+          <div class="project-accent"></div>
+          <h3 class="project-title">Arabic Sign Language Recognition</h3>
+          <div class="project-tags">
           <span class="project-tag">Python</span>
           <span class="project-tag">Computer Vision</span>
           <span class="project-tag">Streamlit</span>
         </div>
+        </div>
+        <div class="project-description">
+          <p class="project-desc">Evaluated a custom CNN alongside pre-trained ResNet50 and MobileNetV3 models, achieving 95.24% validation accuracy. Deployed via Streamlit Cloud with interactive demos to aid sign learning.</p>
+        </div>
       </div>
 
       <div class="project-card fade-in" data-category="simulation python">
-        <div class="project-accent"></div>
-        <h3 class="project-title">Procedural N-body Solar System Simulation</h3>
-        <p class="project-desc">Developed an N-body orbital simulation with stable planetary orbits, asteroid belts, cinematic camera movement, and Python-based procedural planet generation.</p>
-        <div class="project-tags">
+        <div class="project-summary">
+          <div class="project-accent"></div>
+          <h3 class="project-title">Procedural N-body Solar System Simulation</h3>
+          <div class="project-tags">
           <span class="project-tag">Unity</span>
           <span class="project-tag">C#</span>
           <span class="project-tag">Python</span>
         </div>
+        </div>
+        <div class="project-description">
+          <p class="project-desc">Developed a physics-based N-body solar system simulator using Leapfrog integration, enabling numerically stable orbital mechanics and long-term gravitational simulations. Implemented procedural planet generation using Fibonacci sphere meshes and fractal noise to create realistic planetary terrain, alongside dynamically generated asteroid belts and cinematic camera systems for interactive exploration. Leveraged Python for simulation prototyping and Unity/C# for real-time visualisation, optimising numerical accuracy, performance, and visual realism.</p>
+        </div>
       </div>
 
       <div class="project-card fade-in" data-category="python data">
-        <div class="project-accent"></div>
-        <h3 class="project-title">Global CO₂ Emissions Interactive Dashboard</h3>
-        <p class="project-desc">Built an interactive dashboard to visualize global CO₂ trends through animated charts, maps, heatmaps, 3D plots, and fuel-source analysis.</p>
-        <div class="project-tags">
+        <div class="project-summary">
+          <div class="project-accent"></div>
+          <h3 class="project-title">Global CO₂ Emissions Interactive Dashboard</h3>
+          <div class="project-tags">
           <span class="project-tag">Python</span>
           <span class="project-tag">Streamlit</span>
           <span class="project-tag">pandas</span>
           <span class="project-tag">Plotly</span>
+        </div>
+        </div>
+        <div class="project-description">
+          <p class="project-desc">Built an interactive dashboard to visualize global CO₂ trends through animated charts, maps, heatmaps, 3D plots, and fuel-source analysis.</p>
         </div>
       </div>
 

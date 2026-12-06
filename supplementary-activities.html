@@ -6,7 +6,7 @@
 <title>Supplementary Activities — Alreem Alkaabi</title>
 <meta name="description" content="Certifications, professional development, and work experience, from oldest to latest.">
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="styles.css?v=20261115-centered-rows">
+<link rel="stylesheet" href="styles.css?v=20261206-panel-photo-small">
 </head>
 <body>
 <nav aria-label="Main navigation">
@@ -83,12 +83,12 @@
 
 
       </div>
-      <div class="timeline-item fade-in" data-date="2026-06-01">
-        <p class="timeline-date">June – July 2026</p>
+      <div class="timeline-item fade-in" data-date="2026-06-08">
+        <p class="timeline-date">8 June – 13 July 2026</p>
       <article id="etisalat" class="work-entry-card">
         <div>
           <div class="entry-meta-row">
-            <span class="entry-pill accent">June – July 2026</span>
+            <span class="entry-pill accent">8 June – 13 July 2026</span>
             <span class="entry-pill">Abu Dhabi, UAE</span>
             <span class="entry-pill">186 Hours</span>
           </div>
@@ -96,22 +96,55 @@
           <div class="entry-org">Etisalat UAE</div>
           <div class="entry-body">
             <ul class="experience-bullets">
-              <li>Developed AI use cases for customer operations, including requirement analysis and business requirements document (BRD) writing.</li>
-              <li>Completed a System Support rotation, assisting with user acceptance testing (UAT), software testing, automation initiatives, and real-time support for field technicians.</li>
-              <li>Conducted stakeholder interviews and competitor research to design new AI use cases and presented recommendations to management.</li>
+              <li>Joined Etisalat's Demand Delivery Management team to identify and prototype AI use cases for the Customer Operations Department. Proposed four and built one into a working NLP tool.</li>
+              <li>Built a four-stage NLP pipeline in JavaScript (Transformers.js) to analyze multilingual customer feedback on technician performance: OPUS-MT translation, MobileBERT technician-feedback detection, DistilBERT sentiment classification, and theme grouping (e.g., punctuality, installation quality). Cut a monthly analysis from 10+ hours to minutes.</li>
+              <li>Delivered it as a single interactive HTML dashboard using ONNX Runtime Web to run models locally, so company data never leaves the user's device. Supports filtering by technician, regional comparison, and report export, demonstrated on sample data. Proposed a production architecture (FastAPI, SQL) for scalable survey processing, model inference, and historical reporting.</li>
+              <li>Wrote BRDs and presented recommendations to management for all four proposals, based on stakeholder interviews, workflow analysis, and competitor research: Customer Feedback Analytics for Technician Performance Tool, Intelligent Ticketing and Triage Application, Digital Twin System for Predictive ONT Alarm Detection, and an AI and Automation Project Management and Technology Roadmapping Platform.</li>
+              <li>Completed a System Support rotation covering user acceptance testing (UAT), software testing, automation initiatives, and real-time support for field technicians.</li>
             </ul>
           </div>
         </div>
         <section class="report-placeholder report-essay" aria-labelledby="etisalat-report-title">
           <h4 id="etisalat-report-title">Beyond Technology: Lessons from My AI Internship at Etisalat</h4>
           <p>This summer I completed a six-week internship in the customer operations department at Etisalat within the Demand Delivery Management (DDM) team.</p>
-          <p>I began with onboarding sessions with each team in our section and studied the company's annual reports and intranet pages. This corrected a misconception I had seen Etisalat mostly as a telecom provider, but it actually operates globally and owns other major companies within the country in many areas not just telecom.</p>
-          <p>After that I completed a rotation with the system support team. Shadowing colleagues in their meetings each day and learning about what their day looks like in their respective roles. This was challenging at first as our teams were spread across different offices. But over time, I became more comfortable joining discussions, asking questions, and following up.</p>
+          <p>I began with onboarding sessions with each team in our section and studied the company's annual reports and department intranet pages. This corrected a misconception. I had seen Etisalat mostly as a telecom provider, but it operates globally and owns other major companies within the country and abroad, spanning areas well beyond telecom, including AI and business solutions, infrastructure, and fintech. Its work also reaches nine verticals: construction, education, finance, healthcare, hospitality, logistics and transportation, manufacturing, oil and gas, and retail.</p>
+          <p>After that I completed a rotation with the system support team. Shadowing colleagues in their meetings each day and learning about what their day looks like in their respective roles. This was challenging at first as our teams were spread across different offices and emirates. But over time, I became more comfortable joining discussions, asking questions, and following up.</p>
           <p>During this period, I also worked with Abu Shariq and Faisal Javed, the experts on AI enablement in customer operations system support. Through them I learned that development for each department in Etisalat is handled by dedicated teams. From our side, we submit approved proposals (BRDs and SRDs) to the development team and follow up until the use case is delivered. This showed me that a good idea is only the first step. It also needs a clear proposal, thorough requirements analysis, prioritization, an assessment of impact and ROI, and persistent follow-up.</p>
-          <p>The main project of my internship began with a single instruction from my line manager: determine how we can use AI in customer operations. I was surprised by how much freedom this gave me, but it was harder than it sounded, because all the obvious use cases were already in development. Finding something new meant looking more closely.</p>
-          <p>I approached the problem in three ways. First, I analysed a typical workday for each of my colleagues, looking for tasks that AI could automate or make more efficient. Second, I interviewed them to identify areas that could benefit from AI and solicit requirements they have for proposed UCs. Third, I researched what Etisalat's competitors were doing. Together, these helped me identify opportunities grounded in the team's real daily work rather than in theory.</p>
-          <p>On my final day, I delivered my presentation, supported by a few demos I built using Stream lit and pretrained models for some of the use cases.</p>
-          <p>This was not a highly technical internship. Still it was extremely valuable and in some ways it taught me more than a technical role would have, especially as modern AI tools have made many aspects of software development more accessible. Learning about AI through university courses is very different from seeing how a company uses it. I now understand that successful AI adoption depends as much on process, communication and collaboration as it does on the technology.</p>
+          <p>The main project of my internship began with a single instruction from my line manager: determine how we could use AI in customer operations. I was surprised by how much freedom this gave me, but it was harder than it sounded, because all the obvious use cases were already in development. Finding something new meant looking more closely.</p>
+          <p>So I approached the problem in three ways. First, I analysed a typical workday for each of my colleagues, looking for tasks that AI could automate or make more efficient. Second, I interviewed them to identify where AI could help and to gather their requirements for the proposed use cases. Third, I researched what Etisalat's competitors were doing. Together, these steps helped me identify opportunities grounded in the team's real daily work rather than in theory. This led to four use case proposals addressing operational challenges within Customer Operations and Systems Support:</p>
+          <ul>
+            <li>Customer Feedback Analytics for Technician Performance</li>
+            <li>Intelligent Ticketing and Triage</li>
+            <li>Digital Twin for Predictive ONT Alarm Detection</li>
+            <li>AI and Automation Project Management and Technology Roadmapping Platform</li>
+          </ul>
+          <p>Although each proposal addressed a different challenge, together they aimed to improve decision-making, reduce manual effort, and enable more proactive operational support. The first was developed in the greatest depth, through a browser based prototype built with demo data.</p>
+          <h5>Customer Feedback Analytics for Technician Performance</h5>
+          <p>I came up with this idea after watching a colleague spend hours reviewing thousands of post-service survey responses and preparing reports. The numerical ratings were straightforward to summarise, but the written comments took much longer to analyse. Customers wrote in multiple languages, used regional dialects, switched between Arabic and English, and expressed feedback through informal spellings and emojis. I wanted to make it easier to identify comments about technician performance and turn them into useful reports.</p>
+          <p>I built a browser-based prototype and packaged it as a single HTML file so my colleague could test it on their own device. They could open the file in a browser and upload the Excel spreadsheet directly. I built the prototype with HTML, CSS and JavaScript, using Transformers.js and ONNX Runtime Web to run the models in the browser. The analysis pipeline has four stages:</p>
+          <ol>
+            <li><strong>Language identification and translation</strong><strong>: </strong>The system identifies the language of each comment and uses OPUS-MT to translate non-English comments for further analysis.</li>
+            <li><strong>Relevance classification</strong><strong>: </strong>The MobileBERT MNLI zero-shot classification model identifies comments about technician performance and filters out unrelated feedback on topics such as billing, pricing, promotions and wider network issues.</li>
+            <li><strong>Sentiment analysis</strong><strong>: </strong>A multilingual DistilBERT model classifies relevant comments as positive, neutral or negative. The prototype combines these results with numerical ratings to give a more complete view of customer satisfaction.</li>
+            <li><strong>Thematic classification</strong><strong>: </strong><strong> </strong>A second zero-shot classification step groups comments by theme, including professionalism, communication, punctuality, installation quality, problem resolution and technical competence.</li>
+          </ol>
+          <p>The dashboard shows sentiment, feedback themes, regional comparisons and trends over time. Users can filter survey results by technician to review individual performance and download reports directly from the dashboard.</p>
+          <p>After the initial model download, all analysis runs locally in the browser. This company data on the device during processing and avoids commercial AI API fees. Using open-source models also makes it possible to replace or fine-tune them in the future.</p>
+          <p>I did not have direct access to the dataset, so I could demonstrate the workflow but could not measure model performance on real customer feedback. Further testing would be needed to assess translation quality, classification accuracy and sentiment detection, particularly for comments that use dialectal Arabic, mix languages, contain informal spellings or consist entirely of emojis.</p>
+          <p>For a production version, I proposed a FastAPI backend, a SQL database and a lightweight web frontend. The backend would handle preprocessing, model inference, reporting and dashboard queries. The database would store survey records, historical results, user information and reports. Connecting the system directly to the survey source could replace manual Excel uploads and support reporting across multiple operational teams.</p>
+          <h5>Intelligent Ticketing and Triage</h5>
+          <p>Building on the same goal of reducing manual analysis, this proposal focused on improving how operational incident reports are classified and routed. The proposed system would combine natural language processing with supervised machine learning to analyse ticket descriptions, identify key fault indicators, and assign incidents to predefined categories.</p>
+          <p>Text embeddings and classification models could identify issue types, estimate severity, detect duplicate incidents, and recommend routing actions based on historical resolution patterns. A knowledge base of closed tickets, searchable through semantic similarity, would let support teams retrieve comparable incidents and reduce diagnosis time.</p>
+          <p>The system is intended as an AI-assisted decision-support tool rather than a fully autonomous one. Human oversight would remain central, while the system reduces repetitive triage work and supports more consistent decisions. It would also replace the current distributed issue-handling process, which is not consolidated and makes it difficult to track which issues have been reported and which tickets each employee has completed.</p>
+          <h5>Digital Twin for Predictive ONT Alarm Detection</h5>
+          <p>This proposal addressed a different need: moving from reactive troubleshooting to predictive network maintenance. The system would create a virtual representation of the fibre access network to model how Optical Network Terminals behave under different operating conditions.</p>
+          <p>The digital twin would ingest telemetry streams, alarm logs, performance metrics, and historical fault records to keep an up-to-date picture of network condition. Machine learning models trained on historical alarm sequences could then identify patterns that precede service degradation or equipment failure.</p>
+          <p>By combining predictive analytics with simulation-based modelling, engineers could estimate failure probabilities, prioritise maintenance, and test hypothetical scenarios before changing the live environment. This would support earlier intervention and make network operations more efficient.</p>
+          <h5>AI and Automation Project Management and Technology Road mapping Platform</h5>
+          <p>The final proposal focused on improving visibility, coordination, and governance across AI and automation initiatives. The platform would centralise project information, milestones, dependencies, risks, and implementation status, and use natural language processing to analyse project documentation.</p>
+          <p>Meeting transcripts, emails, and technical documents could be processed to extract action items, responsible stakeholders, delivery dates, and risks. Semantic search would let users find decisions, requirements, and technical discussions across large volumes of documentation.</p>
+          <p>The platform would therefore serve two purposes: supporting project management and acting as a knowledge repository. Together, these functions could improve coordination, reduce information fragmentation, and give stakeholders a clearer view of progress across multiple technology initiatives.</p>
+          <p>Overall, developing these proposals strengthened my skills in technical requirements engineering, solution architecture design, machine learning system planning, and feasibility assessment. It also gave me practical insight into the challenges of deploying AI in enterprise environments, particularly around data quality, governance, scalability, model validation, and systems integration.</p>
           <p>The internship also helped me build professional skills I had not yet developed. Such as how to participate effectively in meetings, communicate clearly with colleagues, and collaborating across teams and locations. The project taught me to take initiative, to ask good questions, and to keep going when the obvious answers were already taken.</p>
           <p>I am grateful to Nujood Alshamisi, Abu Shariq, Faisal Javed, and the rest of the team for their guidance and patience. This experience gave me confidence in my ability to contribute to a professional environment, and it has shaped how I think about my future career.</p>
         </section>
@@ -123,12 +156,12 @@
         </figure>
       </article>
       </div>
-      <div class="timeline-item fade-in" data-date="2026-07-01">
-        <p class="timeline-date">July 2026</p>
+      <div class="timeline-item fade-in" data-date="2026-07-28">
+        <p class="timeline-date">28–29 July 2026</p>
         <article id="du" class="work-entry-card">
           <div>
             <div class="entry-meta-row">
-              <span class="entry-pill accent">July 2026</span>
+              <span class="entry-pill accent">28–29 July 2026</span>
               <span class="entry-pill">Dubai, UAE</span>
               <span class="entry-pill">12 Hours</span>
             </div>
@@ -146,12 +179,12 @@
           </figure>
         </article>
       </div>
-      <div class="timeline-item fade-in" data-date="2026-07-01">
-        <p class="timeline-date">July – September 2026</p>
+      <div class="timeline-item fade-in" data-date="2026-07-14">
+        <p class="timeline-date">14 July – 10 September 2026</p>
       <article id="huawei" class="work-entry-card">
         <div>
           <div class="entry-meta-row">
-            <span class="entry-pill accent">July – September 2026</span>
+            <span class="entry-pill accent">14 July – 10 September 2026</span>
             <span class="entry-pill">Abu Dhabi, UAE · Hangzhou &amp; Shenzhen, China</span>
             <span class="entry-pill">~240 Hours</span>
           </div>
@@ -159,78 +192,30 @@
           <div class="entry-org">Huawei</div>
           <div class="entry-body">
             <ul class="experience-bullets">
-              <li>Selected for the Huawei &amp; Nafis International Program 2026, completing two months of technical training in the UAE and China.</li>
-              <li>Gained hands-on exposure to AI and large language models (including DeepSeek), big data, cloud computing, 5G, enterprise networking, storage and server technologies, and ransomware protection.</li>
-              <li>Explored enterprise ICT infrastructure through visits to Huawei’s data center laboratories, wireless network facilities, Cyber Security and Privacy Protection Transparency Center, and Dongguan headquarters.</li>
+              <li>Completed intensive technical training through the Nafis International Program, combining industry-focused sessions in the UAE with advanced training at Huawei’s facilities in China.</li>
+              <li>Studied sovereign AI infrastructure, including Huawei Cloud Stack, AI data centers, and the systems that support cloud and AI workloads.</li>
+              <li>Studied prompt engineering and model fine-tuning for large language models (LLMs), including DeepSeek.</li>
+              <li>Explored methods for developing AI agents for financial applications.</li>
+              <li>Examined 5G networks, optical communications, and command systems for critical communications. Explored applications in smart cities, intelligent transportation, and e-government cloud services.</li>
+              <li>Completed cybersecurity training covering security awareness, ransomware protection, and data backup with Huawei OceanProtect.</li>
+              <li>Gained firsthand exposure to China’s technology ecosystem through industry visits and cultural activities in Hangzhou, Shenzhen, Shanghai, Beijing, and Dongguan.</li>
             </ul>
           </div>
         </div>
-        <section class="report-placeholder report-essay reflection-with-photos" aria-labelledby="huawei-report-title">
+        <section class="report-placeholder report-essay" aria-labelledby="huawei-report-title">
           <h4 id="huawei-report-title">A Reflection on the Nafis International Program with Huawei: Learning, Growth and Future Goals</h4>
           <p><em>Sometimes one opportunity can completely change the way you see your future.</em></p>
           <p>This past summer I had the incredible opportunity to be part of the second cohort of the Nafis International Program with Huawei. The program took me from classrooms in Abu Dhabi to training centers and technology labs in China. I learned about AI, cybersecurity, cloud computing, big data and 5G, but the experience also helped me develop a global perspective, step out of my comfort zone, and see new pathways I could take to develop myself that I had never considered before.</p>
           <p>Launched by the Emirati Talent Competitiveness Council and Huawei, the program gives selected UAE nationals the opportunity to gain international experience through technical training and professional exposure. Our first four weeks were based at Khalifa University in Abu Dhabi, followed by four weeks in China, mainly at Huawei’s training centers in Hangzhou and Shenzhen.</p>
-          <div class="reflection-photo-row single">
-            <figure class="reflection-photo">
-              <a href="images/huawei-photos/hangzhou-training-group.jpeg?v=2" target="_blank" rel="noopener" aria-label="Open photo: Group photo at the Huawei training center in Hangzhou.">
-                <img src="images/huawei-photos/hangzhou-training-group.jpeg?v=2" alt="Group photo at the Huawei training center in Hangzhou." loading="lazy">
-              </a>
-              <figcaption>Group photo at the Huawei training center in Hangzhou. 08/26/2026</figcaption>
-            </figure>
-          </div>
           <p>The first week’s lectures changed how I saw services I had taken for granted. We studied government cloud platforms, public services and emergency command centers. I use TAMM and rely on our police and emergency services without thinking about the systems behind them. E-government is as much an engineering achievement as it is a policy one. The second week, on 5G, optical networks and intelligent transportation, showed me how much depends on connectivity, and the complexity of the technology behind them.</p>
           <p>The third week was my favorite. We worked through hands-on labs on prompt engineering, retrieval-augmented generation (RAG), AI agents and model fine-tuning. Comparing DeepSeek and OpenAI made me curious about how politics and national priorities shape technology development in China and the West, and why some companies release their models openly while others keep them private. Our final week covered financial AI and cybersecurity for banking, plus sessions with leaders from key organizations.</p>
           <p>After a rigorous selection process, I was fortunate to be chosen for the second phase of the program in China. I traveled to Hangzhou, where we spent our first two weeks, during which we also visited Shanghai and Beijing, before continuing our training in Shenzhen for the final two weeks.</p>
           <p>The training in China built on what we had learned in Abu Dhabi. We covered big-data applications, large AI models, communications networks, 5G, cloud infrastructure, AI data centers and ransomware protection. Visiting Huawei’s labs and facilities helped me better understand the lectures. We saw data-center systems, wireless networks, storage technologies and cloud facilities, as well as flagship stores and exhibition halls. We also visited Huawei’s Ox Horn Campus in Dongguan. Seeing these places in person helped me understand the scale of the ICT infrastructure behind the technologies we had studied and its industry applications.</p>
           <p>One of the most meaningful experiences of the program was our visit to the UAE Embassy in Beijing, where we met His Excellency Hussain bin Ibrahim Al Hammadi, the UAE Ambassador to China. His encouragement and guidance on pursuing higher education in China left a lasting impression on me. Hearing about the opportunities available to Emirati students, alongside experiencing life in China, opened my mind to pursuing a degree there. I left the visit motivated to explore this possibility, with a deeper appreciation for the support our country provides its students in pursuing opportunities abroad.</p>
-          <div class="reflection-photo-row trio">
-            <figure class="reflection-photo">
-              <a href="images/huawei-photos/server-facilities.jpeg" target="_blank" rel="noopener" aria-label="Open photo: Exploring Huawei’s server and data-center facilities.">
-                <img src="images/huawei-photos/server-facilities.jpeg" alt="Exploring Huawei’s server and data-center facilities." loading="lazy">
-              </a>
-              <figcaption>Exploring Huawei’s server and data-center facilities.</figcaption>
-            </figure>
-            <figure class="reflection-photo">
-              <a href="images/huawei-photos/technology-exhibition.png" target="_blank" rel="noopener" aria-label="Open photo: Exploring Huawei’s technology exhibitions.">
-                <img src="images/huawei-photos/technology-exhibition.png" alt="Exploring Huawei’s technology exhibitions." loading="lazy">
-              </a>
-              <figcaption>Exploring Huawei’s technology exhibitions.</figcaption>
-            </figure>
-            <figure class="reflection-photo">
-              <a href="images/huawei-photos/uae-embassy-beijing.jpeg" target="_blank" rel="noopener" aria-label="Open photo: Visit to the UAE Embassy in Beijing.">
-                <img src="images/huawei-photos/uae-embassy-beijing.jpeg" alt="Visit to the UAE Embassy in Beijing." loading="lazy">
-              </a>
-              <figcaption>Visit to the UAE Embassy in Beijing.</figcaption>
-            </figure>
-          </div>
-          <p>This was my first visit to China and I was relieved to find everyday life to be very safe and extremely convenient in the cities I visited, especially once I learned to use the local apps. Finding my way around, communicating across language barriers and handling unfamiliar situations really helped me become more confident and adaptable.</p>
-          <p>What impressed me most was the work ethic of the Chinese professionals we met. Their focus on diligence, commitment to excellence, and respect for time and punctuality made me reflect on my own habits. I want to bring that discipline to how I prepare for classes and manage my daily life.</p>
-          <p>I returned with greater ambition and a stronger sense of what I need to do next. Meeting talented people and seeing the environments they work in motivated me to take my own development more seriously. I want to become a better student, strengthen my technical skills so that I can compete and contribute alongside people of that caliber.</p>
-          <div class="reflection-photo-row pair">
-            <figure class="reflection-photo">
-              <a href="images/huawei-photos/coffee-and-conversation.png" target="_blank" rel="noopener" aria-label="Open photo: Coffee and conversation during the program.">
-                <img src="images/huawei-photos/coffee-and-conversation.png" alt="Coffee and conversation during the program." loading="lazy">
-              </a>
-              <figcaption>Cultural Exchange</figcaption>
-            </figure>
-            <figure class="reflection-photo">
-              <a href="images/huawei-photos/shenzhen-classroom.png" target="_blank" rel="noopener" aria-label="Open photo: A training session at the Huawei Campus in Shenzhen.">
-                <img src="images/huawei-photos/shenzhen-classroom.png" alt="A training session at the Huawei Campus in Shenzhen." loading="lazy">
-              </a>
-              <figcaption>A training session at the Huawei Campus in Shenzhen.</figcaption>
-            </figure>
-          </div>
           <p>Since returning, I have started taking evening Chinese classes. My goal is to pass HSK 1 by the end of this year, followed by HSK 2 and HSK 3 by fall next year. So far, learning the language has been challenging but much easier than I expected, and it has been incredibly rewarding and exciting. It gives me a way to keep building on an experience that meant a great deal to me.</p>
           <p>After graduating next year, I plan to pursue a master’s degree in China. My dream is to study Advanced Computing at Tsinghua University, but I will also apply to programs at other Chinesse universities.</p>
-          <p>I know these ambitions will require consistent effort and discipline. But my experience throughout the program gave me the confidence to pursue them and a clearer reason to work toward them. I am deeply grateful for the many opportunities my country has provided me with throughout my studies, and I want to make good use of them: to learn as much as I can, challenge myself and bring that knowledge and experience back to serve the UAE.</p>
-          <div class="reflection-photo-row single">
-            <figure class="reflection-photo">
-              <a href="images/huawei-photos/closing-ceremony.jpeg" target="_blank" rel="noopener" aria-label="Open photo: Group photo at the program’s closing ceremony.">
-                <img src="images/huawei-photos/closing-ceremony.jpeg" alt="Group photo at the program’s closing ceremony." loading="lazy">
-              </a>
-              <figcaption>Group photo at the program’s closing ceremony. 10/08/2026</figcaption>
-            </figure>
-          </div>
+          <p>I know these ambitions will require consistent effort and discipline to achieve. However, my experience throughout the program gave me the confidence to pursue them, a clearer sense of purpose, and renewed determination to strive for greater achievements. I am deeply grateful for the many opportunities that my country has provided me with throughout my studies, and I want to make the most of them by learning as much as I can, challenging myself, and bringing that knowledge and experience back to serve the UAE.</p>
+          <p>I would also like to express my sincere appreciation to H.E. Ghannam AlMazrouei, Abdulqader Aljaberi, Sherry Tong, Public Relations Manager at Huawei, and Leiguang Cao, Senior Vice President of Huawei UAE, for their valuable support and contributions to this experience. I am equally grateful to the Emirati Talent Competitiveness Council, Huawei, and the Nafis International Program team for making this opportunity possible and supporting Emirati youth.</p>
         </section>
         <div class="certificate-gallery" aria-label="Huawei certificates">
           <figure>
@@ -254,20 +239,78 @@
         </div>
       </article>
       </div>
-      <div class="timeline-item fade-in" data-date="2026-10-01">
-        <p class="timeline-date">October – December 2026</p>
-        <article id="elite-finance" class="work-entry-card">
+      <div class="timeline-item fade-in" data-date="2026-10-05">
+        <p class="timeline-date">5–6 October 2026</p>
+        <article id="uaeu-career-fair" class="work-entry-card event-with-photo">
           <div>
             <div class="entry-meta-row">
-              <span class="entry-pill accent">October – December 2026</span>
+              <span class="entry-pill accent">5–6 October 2026</span>
+              <span class="entry-pill">UAEU Crescent Building Hall</span>
+              <span class="entry-pill">4 Hours</span>
+            </div>
+            <h3 class="entry-title">UAEU Career Fair 2026</h3>
+            <div class="entry-org">Career Fair</div>
+            <div class="event-content">
+              <div class="entry-body">
+              <p>I attended the ADNOC CV Clinic &amp; Mock Interviews event, where I received valuable feedback on my CV and interview skills. I am grateful to Amna AlSuwaidi from ADNOC Onshore for her kind words and encouragement.</p>
+              <p>I also visited several company booths to explore opportunities for my university’s internship requirement. Previously, I had questioned the value of career fairs, as company representatives often directed students to apply online anyways. This experience changed my perspective. Speaking with representatives gave me the chance to introduce myself, discuss my interests and, at booths where my CV attracted interest, connect directly with people involved in recruitment. These conversations helped me see how attending in person can help create opportunities to stand out among the many applicants and network.</p>
+            </div>
+              <figure class="event-photo">
+                <a href="images/uaeu-career-fair.jpeg" target="_blank" rel="noopener" aria-label="View UAEU Career Fair photo at full size">
+                  <img src="images/uaeu-career-fair.jpeg" alt="Company booths and attendees at the UAEU Career Fair in Crescent Building Hall" loading="lazy">
+                </a>
+              </figure>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="timeline-item fade-in" data-date="2026-11-23">
+        <p class="timeline-date">23 November 2026</p>
+        <article id="emirati-youth-panel" class="work-entry-card event-with-photo">
+          <div>
+            <div class="entry-meta-row">
+              <span class="entry-pill accent">23 November 2026</span>
+              <span class="entry-pill">UAEU Library Auditorium</span>
+              <span class="entry-pill">1.5 Hours</span>
+            </div>
+            <h3 class="entry-title">Emirati Youth and Shaping Awareness: The Responsibility of the Word and Leading the Future</h3>
+            <div class="entry-org">Panel discussion event</div>
+            <div class="event-content">
+              <div class="entry-body">
+              <p>I attended a panel discussion with H.E. Sheikh Abdulla bin Mohammed bin Butti Al Hamed, Chairman of the National Media Authority, on the role of Emirati youth in shaping awareness and leading the future.</p>
+              <p>The discussion explored the responsible use of AI in media and e-government, the influence of social media and Emirati content creators. It also highlighted opportunities in film, music, and children's storytelling.</p>
+              <p>One message that stood out to me was the important role Emirati youth can play on social media platforms in shaping positive and meaningful narratives. The session also reinforced the value of continuously learning and developing the skills needed for the future.</p>
+            </div>
+              <figure class="event-photo">
+            <a href="images/emirati-youth-panel.jpg" target="_blank" rel="noopener" aria-label="View panel discussion photo at full size">
+              <img src="images/emirati-youth-panel.jpg" alt="Panel discussion on Emirati youth and shaping awareness at UAEU Library Auditorium" loading="lazy">
+            </a>
+          </figure>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="timeline-item fade-in" data-date="2026-10-11">
+        <p class="timeline-date">11 October – 27 December 2026</p>
+        <article id="elite-finance" class="work-entry-card event-with-photo">
+          <div>
+            <div class="entry-meta-row">
+              <span class="entry-pill accent">11 October – 27 December 2026</span>
               <span class="entry-pill">Abu Dhabi, UAE</span>
             </div>
             <h3 class="entry-title">Elite Finance Program</h3>
             <div class="entry-org">ADGM Academy &amp; Nafis</div>
-            <div class="entry-body">
+            <div class="event-content">
+              <div class="entry-body">
               <p>I am enrolled in the Elite Finance Training Program, launched by Nafis and delivered by ADGM Academy, which provides training in finance and investment, as well as support in securing internships and private-sector job opportunities within the industry.</p>
               <p>We have weekly classes every Sunday with around 30 students from finance, economics, and non-traditional backgrounds like mine. Although much of the course content is not new to me, it has been very valuable to gain hands-on experience applying what we learn, especially as I prepare to retake the CFA Level I exam in February.</p>
               <p>I was assigned to the Technology, IT, and Telecommunications group, where we are focusing on analysing Presight. So far, we have completed a macroeconomic analysis and are currently working on an industry analysis.</p>
+            </div>
+              <figure class="event-photo">
+                <a href="images/elite-finance-session.jpg" target="_blank" rel="noopener" aria-label="View Elite Finance Program photo at full size">
+                  <img src="images/elite-finance-session.jpg" alt="Classroom session and study notes during the Elite Finance Program" loading="lazy">
+                </a>
+              </figure>
             </div>
           </div>
         </article>
