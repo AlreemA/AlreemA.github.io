@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
         observer.unobserve(e.target);
       }
     });
-  }, { threshold: 0.1 });
+  }, { threshold: 0 });
   document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 });
 
